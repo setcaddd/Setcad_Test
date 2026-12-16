@@ -1,0 +1,97 @@
+THIRD-PARTY NOTICES / ÜÇÜNCÜ TARAF BİLDİRİMLERİ
+
+Bu program, aşağıda listelenen üçüncü taraf yazılım bileşenlerini kullanmaktadır. Bu bileşenler kendi lisans koşulları ve telif hakları kapsamında kullanılmaktadır.
+
+This software uses the following third-party software components. These components are used under their respective license terms and copyright notices.
+
+1. ACadSharp (ACadSharp.dll)
+
+Project: ACadSharp
+Repository: https://github.com/DomCR/ACadSharp
+License: MIT License
+Copyright (c) 2021 Albert Domenech
+
+MIT License
+
+Copyright (c) 2021 Albert Domenech
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+2. LibTessDotNet (LibTessDotNet.dll)
+
+Project: LibTessDotNet
+Repository: https://github.com/speps/LibTessDotNet
+License: SGI Free Software License B (Version 2.0, September 18, 2008)
+Copyright (C) 2011 Silicon Graphics, Inc.
+
+SGI FREE SOFTWARE LICENSE B (Version 2.0, Sept. 18, 2008)
+
+Copyright (C) 2011 Silicon Graphics, Inc.
+
+All Rights Reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice including the dates of first publication and either this permission notice or a reference to http://oss.sgi.com/projects/FreeB/ shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL SILICON GRAPHICS, INC. BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Except as contained in this notice, the name of Silicon Graphics, Inc. shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Software without prior written authorization from Silicon Graphics, Inc.
+
+3. OpenTK (OpenTK.dll)
+
+Project: OpenTK - The Open Toolkit
+Repository: https://github.com/opentk/opentk
+License: MIT License
+Copyright (c) 2006-2019 Stefanos Apostolopoulos for the Open Toolkit project.
+
+MIT License
+
+Copyright (c) 2006-2019 Stefanos Apostolopoulos for the Open Toolkit project.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Third-party licenses may also apply to additional components distributed with OpenTK. Please refer to the OpenTK THIRD_PARTIES.md file for applicable notices.
+
+4. NCSEcw (NCSEcw.dll)
+
+Component: NCSEcw / ERDAS ECW JPEG 2000 SDK
+Original technology: Earth Resource Mapping
+Current vendor: Hexagon
+License: Proprietary Software License / SDK License Agreement
+
+NCSEcw is part of the ERDAS ECW JPEG 2000 SDK. It is not distributed under the MIT License or the SGI Free Software License.
+
+Its use and redistribution are subject to the applicable Hexagon / ERDAS ECW SDK End User License Agreement (EULA) and the specific licensing terms associated with the SDK version being used.
+
+Users and distributors must comply with the applicable license agreement and redistribution requirements.
+
+Official information: https://www.hexagon.com/
+
+SDK documentation and license agreement: https://bynder.hexagon.com/
+
+GENERAL DISCLAIMER / GENEL SORUMLULUK REDDİ
+
+All third-party software components are provided under their respective copyright notices and license agreements.
+
+The respective authors and copyright holders retain ownership of their software.
+
+This program's developer does not claim ownership of the third-party components listed above.
+
+Each component is provided subject to its respective license terms and warranty disclaimers.
+
+TÜRKÇE AÇIKLAMA
+
+Bu yazılımda kullanılan üçüncü taraf kütüphaneler, kendi lisans koşulları ve telif hakları kapsamında kullanılmaktadır.
+
+Listelenen kütüphanelerin telif hakları ilgili geliştiricilerine ve hak sahiplerine aittir.
+
+Bu yazılımın geliştiricisi, üçüncü taraf kütüphanelerin sahibi olduğunu iddia etmez. İlgili lisans koşullarına ve dağıtım yükümlülüklerine uyulması esastır.
