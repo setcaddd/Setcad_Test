@@ -14,7 +14,7 @@ The purpose of this release is to allow users to explore the software, evaluate 
 
 ## Download
 
-[Download Setcad – Latest Release](#)
+https://github.com/setcaddd/Setcad_Test/releases
 
 ### Current Test Version
 
