@@ -6,7 +6,7 @@ Professional 2D CAD Software for Windows – Free Test Version
 
 Setcad is a Windows-based CAD application designed for 2D technical drawing, drafting, and design.
 
-https://github.com/setcaddd/Setcad_Test/blob/main/setcad_2027_preview2.png
+IMAGE[https://github.com/setcaddd/Setcad_Test/blob/main/setcad_2027_preview2.png]
 
 ## Overview
 
